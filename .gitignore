@@ -1,0 +1,27 @@
+# Data, results, and weights (weights are on Hugging Face)
+data/
+datasets/
+outputs/
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.edf
+*.mat
+
+# Papers and figures are not part of this repository
+*.tex
+*.bib
+*.pdf
+*.docx
+
+# Python and local settings
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.vscode/
+.idea/

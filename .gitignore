@@ -1,7 +1,7 @@
 # Data, results, and weights (weights are on Hugging Face)
-data/
-datasets/
-outputs/
+/data/
+/datasets/
+/outputs/
 *.npy
 *.npz
 *.pt
